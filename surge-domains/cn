@@ -213,6 +213,7 @@ p9-juejin.byteimg.com
 # Included from gitee
 .gitee.com
 .gitee.io
+.giteeusercontent.com
 # End of gitee
 
 .oschina.net
@@ -642,9 +643,11 @@ p9-juejin.byteimg.com
 # 游卡
 .dobest.com
 .langrenclub.com
+.sanguosha.cn
 .sanguosha.com
 .xhlsgs.com
 .xinwuji.com
+.yokagames.com
 .yokaverse.com
 .zhuoyou.com
 # End of yokaverse
@@ -688,15 +691,26 @@ end.shallow.ink
 .leyuansu.com
 # Enhance Gaming
 .heavenlywind.cc
+# 欢乐互娱
+.123u.com
+.huanle.com
+# 聚玩游戏
+.juwan.com
+# ku25游戏平台
+.ku25.com
 # 完美世界 (Note: geosite:wanmei contains more non-game domains)
 .laohu.com
 .wanmei.com
 .wmsj.cn
 .wmupd.com
+# 乐子网
+.lezi.com
 # 乐都网 浙ICP备2024091002号-2
 .ledu.com
 # 龙图游戏 京ICP备11023195号
 .longtugame.com
+# 乐府互娱
+.lovengame.com
 # 北京慕飞科技 京ICP备20006112号-2
 .morefreegame.com
 # 途游
@@ -709,6 +723,8 @@ end.shallow.ink
 .papegames.com
 # Phira
 .phira.cn
+# 儒意景秀
+.ruyi.cn
 # 盛趣游戏 浙ICP备17039406号-1
 .sdo.com
 .shengqugames.com
@@ -729,6 +745,9 @@ end.shallow.ink
 .maimai.wahlap.com
 ## 中二节奏
 .chunithm.wahlap.com
+# 第七大道
+.7road.com
+.wan.com
 # Wine游戏助手 京ICP备18041936号
 .winegame.net
 # 畅玩空间 冀ICP备20019223号
@@ -739,6 +758,9 @@ end.shallow.ink
 .yjwujian.cn
 # 燕云十六声
 .yysls.cn
+# 巨人网络
+.zt-g.com
+.ztgame.com
 # End of category-games-cn
 
 # Included from aamgame
@@ -1282,6 +1304,8 @@ wlog.kuaishou.com
 .ccw.site
 # CdkeyNoGap
 .cdkeynogap.com
+# 航拍网
+.chinahpsy.com
 # 彩视
 .colorv.com
 # 酷音铃声
@@ -1306,6 +1330,8 @@ wlog.kuaishou.com
 .img-space.com
 # 游戏狗
 .gamedog.cn
+# 高手游
+.gaoshouyou.com
 # 三国杀打小抄官网
 .goka.top
 # 海读文学
@@ -1364,6 +1390,8 @@ wlog.kuaishou.com
 .qwapp.top
 .qwdjapp.com
 .yichengwlkj.com
+# 声动活泼
+.shengfm.cn
 # SF轻小说二次元
 .sfacg.com
 # 书海小说
@@ -1436,6 +1464,8 @@ wlog.kuaishou.com
 .gcores.com
 ## IGN中国
 .ign.com.cn
+## 聚侠网
+.juxia.com
 ## 手游那点事
 .nadianshi.com
 ## 游戏日报
@@ -1790,6 +1820,12 @@ wlog.kuaishou.com
 
 # 快递网
 .kuaidi.com
+
+# 我的快递网
+.mykuaidi.com
+
+# 优速快递
+.uce.cn
 # End of category-logistics-cn
 # Media & News & Press
 # Included from category-media-cn
@@ -1806,6 +1842,7 @@ wlog.kuaishou.com
 # Included from cctv
 .cctv.cn
 .cctv.com
+.cctv.com.cn
 .cctv4g.com
 .cctvlib.cn
 .cctvlib.com.cn
@@ -1818,6 +1855,7 @@ wlog.kuaishou.com
 .chinalive.com
 .chinaott.com
 .citv.net.cn
+.cmgadx.com
 .cnms.net.cn
 .cntv.cn
 .cntv.com.cn
@@ -1838,10 +1876,13 @@ wlog.kuaishou.com
 .tvcc.cn
 .tvcc.com.cn
 .yangshipin.cn
+.yspapp.cn
 .zggbdszt.cn
 .zggbdszt.com.cn
 .zggbdszt.net.cn
 .zygbdszt.net.cn
+
+# Punycode domains
 
 # Ads/tracking
 .ad.cctv.com
@@ -2551,6 +2592,7 @@ ctdsb.clouddiffuse.xyz
 .hupu.com
 .hupucdn.com
 .shihuo.cn
+.shihuocdn.cn
 # End of hupu
 # Included from meipian
 # 美篇
@@ -2584,6 +2626,7 @@ ctdsb.clouddiffuse.xyz
 
 # 百合网
 .baihe.com
+.vipbaihe.com
 
 # 杭州蛋蛋语音科技有限公司
 .dandan818.com
@@ -2609,6 +2652,7 @@ ctdsb.clouddiffuse.xyz
 
 # 世纪佳缘
 .jiayuan.com
+.jyimg.com
 
 # 脉脉
 .maimai.cn
@@ -3074,9 +3118,14 @@ ctdsb.clouddiffuse.xyz
 .baicaf.com
 ## 航财通·校园付
 .cc-pay.cn
+## 畅捷支付
+.chanpay.com
 ## 橙券
 .51106.cn
 .chengquan.cn
+## 汇付天下
+.cloudpnr.com
+.huifu.com
 ## 国联安基金
 .cpicfunds.com
 ## 易鑫金融
@@ -3104,6 +3153,8 @@ ctdsb.clouddiffuse.xyz
 ## 连连
 .lianlian.com
 .lianlianpay.com
+## 招联消费金融
+.mucfc.com
 ## 银豹收银系统
 .pospal.cn
 ## 趣店
@@ -3117,6 +3168,9 @@ ctdsb.clouddiffuse.xyz
 ## 收钱吧
 .shouqianba.com
 .wosaimg.com
+## 联动优势
+.umfintech.com
+.umpay.com
 ## 易宝支付
 .yeepay.com
 ## 银盛支付
@@ -3713,6 +3767,12 @@ ctdsb.clouddiffuse.xyz
 ## 欣欣旅游网
 .cncn.com
 .cncnimg.cn
+## 得力集团
+.deli-tools.com
+.delicloud.com
+.jslink.com
+.nbdeli.cn
+.nbdeli.com
 ## 嘀嗒出行
 .didachuxing.com
 .didapinche.com
@@ -3785,8 +3845,6 @@ ctdsb.clouddiffuse.xyz
 ## 美物清单
 .maxonesoft.com
 .meiwulist.com
-## 得力集团
-.nbdeli.com
 ## OZONBIGSELL分析产品系统
 .ozonbigsell.com
 ## 朴朴
@@ -3884,6 +3942,8 @@ ss.bjmu.edu.cn
 ## 快速问医生
 .120ask.com
 .120askimages.com
+## 兔灵-药品价格315网
+.315jiage.cn
 ## 39健康网
 .39.net
 ## 安徽药品人才网
@@ -3906,6 +3966,8 @@ ss.bjmu.edu.cn
 ## 壹心理
 .countsheep.cn
 .xinli001.com
+## 中国医药信息查询平台
+.dayi.org.cn
 ## 宁波全网云医疗
 .eword.cn
 ## 好大夫在线
@@ -3996,6 +4058,8 @@ ss.bjmu.edu.cn
 .redcross.org.cn
 ## 宿迁市宿豫区启明金融调解中心
 .sqqmtj.com
+## 中国文明网
+.wenming.cn
 ## 中国殡葬网
 .zgbznet.com.cn
 ## 中国记协网
@@ -4025,6 +4089,7 @@ ss.bjmu.edu.cn
 ## 华夏航空
 .chinaexpressair.com
 ## 中国南方航空
+.csair.cn
 .csair.com
 ## 中国联合航空
 .flycua.com
@@ -4163,6 +4228,7 @@ study.163.com
 .eduu.com
 .eduuu.com
 .gaokao.com
+.kmf.com
 .speiyou.com
 .tal.com
 .xesimg.com
@@ -4170,6 +4236,10 @@ study.163.com
 .youjiao.com
 .zhongkao.com
 .zuowen.com
+
+# 小木虫
+.muchong.com
+.xmcimg.com
 # End of xueersi
 # Included from yuanfudao
 .banmaaike.com
@@ -4287,6 +4357,11 @@ study.163.com
 # 班小二
 .banxiaoer.com
 .banxiaoer.net
+# 众望教育
+.baoxuexi.cn
+.baoxuexiedu.com
+.lxzwedu.com
+.stzy.com
 # 爱思博特国际教育
 .beie.org
 # 毕业之家科研服务平台
@@ -4312,6 +4387,8 @@ study.163.com
 .dict.cn
 # 对分易
 .duifene.com
+# 大学生必备网
+.dxsbb.com
 # 在职研究生教育信息网
 .eduei.com
 # 中公
@@ -4332,6 +4409,8 @@ study.163.com
 .guojibk.com
 # 广州应用科技学院
 .gzasc.com
+# 汉语国学
+.hanyuguoxue.com
 # 华图
 .huatu.com
 .sydw8.com
@@ -4379,12 +4458,16 @@ study.163.com
 # 蜻蜓志愿
 .qingtingai.net
 # 曲一线教育
+.53inside.com
+.53zaixian.com
 .quyixian.com
 # 荣德基教育
 .rongdeji.cn
 .rudder.com.cn
 # 公考知识库
 .saduck.top
+# 星火英语
+.sparke.cn
 # 深圳大学信息中心信息网络安全协会
 .szu.app
 .szu.moe
@@ -4727,6 +4810,10 @@ storage.moegirl.org.cn
 .minimaxi.com
 .xingyeai.com
 
+# Chatterfly
+.chatterfly.cn
+.chatterfly.tencent.com
+.chatterflycdn.com
 # WorkBuddy
 .codebuddy.cn
 .workbuddy.cn
@@ -5413,6 +5500,8 @@ hellowebfonts.oss-cn-beijing.aliyuncs.com
 ## 容联七陌 客服 营销
 .7moor-fs1.com
 .7moor.com
+## 九五云客服
+.95ykf.com
 ## 重庆安运科技股份有限公司
 .aaej.cn
 ## 在意空气
@@ -5526,8 +5615,14 @@ api.blipsandchitz.me
 .jianzhimao.com
 ## 职友集
 .jobui.com
+## 逸创云客服
+.kf5.com
 ## 鹿用
 .luyong.com
+## 美洽客服
+.meiqia.com
+.meiqiacloud.com
+.meiqiausercontent.com
 ## 美食天下
 .meishichina.com
 .meishitx.com
@@ -5541,6 +5636,8 @@ api.blipsandchitz.me
 .paidui.com
 ## 深信服
 .sangfor.com.cn
+## 世强硬创平台
+.sekorm.com
 ## 心知天气
 .sencdn.com
 .seniverse.com
@@ -5562,6 +5659,8 @@ api.blipsandchitz.me
 .tuhu.org
 ## Via 浏览器
 .viayoo.com
+## 卫瓴科技
+.weiling.cn
 ## 微盟
 .weimob.com
 .weimobdc.com
@@ -5569,6 +5668,10 @@ api.blipsandchitz.me
 .wenjuan.com
 ## X 浏览器
 .xbext.com
+## 小鹅通
+.xeknow.com
+.xiaoe-tech.com
+.xiaoeknow.com
 ## 印象笔记
 .yinxiang.com
 ## 用友网络科技
@@ -5629,6 +5732,9 @@ api.blipsandchitz.me
 
 # 邮储银行
 .psbc.com
+
+# 中邮消费金融
+.youcash.com
 
 # 邮乐网
 .ule.com
@@ -5862,10 +5968,13 @@ api.blipsandchitz.me
 .zhlyen.com
 # End of gree
 # Included from haier
+.casarte.com
 .ehaier.com
 .haier.com
 .haier.net
+.haiercash.com
 .haiersmarthomes.com
+.leader.com.cn
 # End of haier
 # Included from hikvision
 # 海康威视
@@ -5887,6 +5996,8 @@ api.blipsandchitz.me
 .hisensekf.com
 .hismarttv.com
 .juhaokan.org
+.ronshen.com.cn
+.vidda.tv
 # End of hisense
 # Included from honor
 .hihonor.cn
@@ -6124,8 +6235,11 @@ api.blipsandchitz.me
 .mzres.com
 # End of meizu
 # Included from midea
+.hualingdq.com.cn
 .irsnp.com
+.littleswan.com
 .mdcdn.cn
+.meizgd.com
 .midea.cn
 .midea.com
 .midea.com.cn
@@ -6184,6 +6298,7 @@ api.blipsandchitz.me
 .360-jr.com
 .360chou.com
 .360daikuan.com
+.360dlcdn.com
 .360huzhubao.com
 .360jie.com
 .360jinrong.net
@@ -6209,6 +6324,7 @@ api.blipsandchitz.me
 .anquanke.com
 .appjiagu.com
 .baomitu.com
+.dhrest.com
 .dhsvc.cn
 .haoso.com
 .haosou.com
@@ -6245,9 +6361,14 @@ api.blipsandchitz.me
 .wukongsafe.cn
 .xiaoluyouxuan.com
 .xiaoluzhidian.com
-.xjietiao.com
 .youhua.com
 .yunpan.cn
+
+# 奇富科技（360数科）
+.360shuke.com
+.qifu.com
+.qifu.tech
+.xjietiao.com
 
 # 北方矢量
 .beifangsl.cn
@@ -6266,6 +6387,18 @@ api.blipsandchitz.me
 .s.so.360.cn
 .s.union.360.cn
 # End of qihoo360
+# Included from skyworth
+# 创维
+.skyworth.com
+.skyworthbox.com
+.skyworthdigital.com
+.skyworthiot.com
+.xiaopaitech.com
+
+# 酷开科技
+.coocaa.com
+.coocaatv.com
+# End of skyworth
 # Included from tcl
 # 粤ICP备2020114412号
 .tclai.top
@@ -6395,6 +6528,9 @@ api.blipsandchitz.me
 .hackernews.cc
 .knownsec.com
 .yunaq.com
+## 梆梆安全
+.bangcle.com
+.everisker.com
 ## 曹操出行
 .caocao.com.cn
 .caocaokeji.cn
@@ -6410,6 +6546,10 @@ api.blipsandchitz.me
 ## 上海互盾信息科技/迅捷PDF
 .daotudashi.com
 .xunjiepdf.com
+## 小天才/步步高
+.eebbk.com
+.eebbk.net
+.okii.com
 ## 飞牛
 .fnnas.com
 .fnnas.net
@@ -6452,14 +6592,16 @@ api.blipsandchitz.me
 .shellpub.com
 .threatbook.cn
 .threatbook.com
+## 奔图打印
+.pantum.cn
 ## 千图网
 .58pic.com
 .qiantucdn.com
+## 老板电器
+.robam.com
+.shoprobam.com
 ## 享道出行
 .saicmobility.com
-## 创维
-.skyworth.com
-.skyworthdigital.com
 ## T3出行
 .t3go.cn
 ## 小拉出行
@@ -6582,7 +6724,6 @@ api.blipsandchitz.me
 .114piaowu.com
 .114shouji.com
 .119you.com
-.123u.com
 .1637.com
 .16888.com
 .16rd.com
@@ -6875,7 +7016,6 @@ api.blipsandchitz.me
 .fxxz.com
 .fzaqjy.com
 .game234.com
-.gaoshouyou.com
 .gaoxiaojob.com
 .gdjdxy.com
 .gdliontech.com
@@ -6988,9 +7128,6 @@ api.blipsandchitz.me
 .jsyks.com
 .juefeng.com
 .julive.com
-.juwan.com
-.juxia.com
-.jyimg.com
 .k366.com
 .kaifubiao.com
 .kaixin001.com
@@ -6999,7 +7136,6 @@ api.blipsandchitz.me
 .kanzhun.com
 .kaopu001.com
 .kejet.net
-.kf5.com
 .kimiss.com
 .kingdee.com
 .kkzj.com
@@ -7063,7 +7199,6 @@ api.blipsandchitz.me
 .meika360.com
 .meilishuo.com
 .meimingteng.com
-.meiqia.com
 .mengtuoshi.wang
 .miaobolive.com
 .miaozhen.com
@@ -7308,7 +7443,6 @@ api.blipsandchitz.me
 .xdwan.com
 .xfdown.com
 .xiaobaixitong.com
-.xiaoe-tech.com
 .xiaogouh5.com
 .xiaoka.tv
 .xiaokaxiu.com

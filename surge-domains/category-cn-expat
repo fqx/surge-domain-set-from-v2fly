@@ -1,0 +1,10 @@
+# Part of Chinese entities but exclusively serving for non-cn area
+# This list is NOT included in `geolocation-cn`, `cn` or `geolocation-!cn`
+
+
+# include:tencent-games @!cn
+# tencent-games is included in tencent
+# youku is included in alibaba
+# include:youku @!cn
+# yuewen is included in tencent
+# include:yuewen @!cn

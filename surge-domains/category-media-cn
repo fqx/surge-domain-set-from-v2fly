@@ -11,6 +11,7 @@
 # Included from cctv
 .cctv.cn
 .cctv.com
+.cctv.com.cn
 .cctv4g.com
 .cctvlib.cn
 .cctvlib.com.cn
@@ -23,6 +24,7 @@
 .chinalive.com
 .chinaott.com
 .citv.net.cn
+.cmgadx.com
 .cnms.net.cn
 .cntv.cn
 .cntv.com.cn
@@ -43,10 +45,13 @@
 .tvcc.cn
 .tvcc.com.cn
 .yangshipin.cn
+.yspapp.cn
 .zggbdszt.cn
 .zggbdszt.com.cn
 .zggbdszt.net.cn
 .zygbdszt.net.cn
+
+# Punycode domains
 
 # Ads/tracking
 .ad.cctv.com
