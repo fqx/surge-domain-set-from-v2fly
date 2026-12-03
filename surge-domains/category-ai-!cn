@@ -189,6 +189,16 @@ antigravity.googleapis.com
 .manus.im
 .manuscdn.com
 # End of manus
+# Included from meta-ai
+.ai.meta.com
+.aidemos.meta.com
+.llama.com
+.meta.ai
+.metaaiusercontent.com
+.metaaivm.com
+.muse.ai
+.vibes.ai
+# End of meta-ai
 # Included from openai
 # Main domain
 .chat.com
@@ -282,12 +292,6 @@ pplx-res.cloudinary.com
 # Kimi/Moonshot
 .kimi.ai
 .moonshot.ai
-
-# Meta
-.meta.ai
-.metaaivm.com
-.metaaiusercontent.com
-.muse.ai
 
 .agentclientprotocol.com
 .anythingllm.com

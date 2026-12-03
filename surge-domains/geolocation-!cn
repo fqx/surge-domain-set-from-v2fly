@@ -193,6 +193,16 @@ antigravity.googleapis.com
 .manus.im
 .manuscdn.com
 # End of manus
+# Included from meta-ai
+.ai.meta.com
+.aidemos.meta.com
+.llama.com
+.meta.ai
+.metaaiusercontent.com
+.metaaivm.com
+.muse.ai
+.vibes.ai
+# End of meta-ai
 # Included from openai
 # Main domain
 .chat.com
@@ -286,12 +296,6 @@ pplx-res.cloudinary.com
 # Kimi/Moonshot
 .kimi.ai
 .moonshot.ai
-
-# Meta
-.meta.ai
-.metaaivm.com
-.metaaiusercontent.com
-.muse.ai
 
 .agentclientprotocol.com
 .anythingllm.com
@@ -27821,6 +27825,7 @@ target.vk.com
 .vkvideo.ru
 .vkworkspace.kz
 .yclients.com
+.yclients.ru
 
 # IDN ccTLD
 
@@ -28601,6 +28606,16 @@ developers.facebook.com
 .messenger.com
 .nbabot.net
 # End of messenger
+# Included from meta-ai
+.ai.meta.com
+.aidemos.meta.com
+.llama.com
+.meta.ai
+.metaaiusercontent.com
+.metaaivm.com
+.muse.ai
+.vibes.ai
+# End of meta-ai
 # Included from oculus
 .binoculus.com
 .buyoculus.com
@@ -28643,12 +28658,7 @@ developers.facebook.com
 # End of whatsapp
 
 .atmeta.com
-.llama.com
-.meta.ai
 .meta.com
-.metaaiusercontent.com
-.metaaivm.com
-.muse.ai
 # End of meta
 # Included from microsoft
 # Included from azure
