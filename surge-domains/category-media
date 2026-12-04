@@ -232,12 +232,6 @@ vs-hls-pushb-uk-live.akamaized.net
 .c-spanvideo.org
 # End of c-span
 # Included from cbs
-# https://www.iana.org/domains/root/db/cbs.html
-# cbs (Revoked)
-
-# https://www.iana.org/domains/root/db/showtime.html
-# showtime (Revoked)
-
 .cbs.com
 .cbscorporation.com
 .cbsi.com
@@ -1602,9 +1596,6 @@ himalaya-exchange.zendesk.com
 .cn-cdn1.skymansion.net
 # End of sky
 # Included from theguardian
-# All .theguardian domains
-# theguardian (never delegated)
-
 .dev-guardianapis.com
 .dev-theguardian.com
 .gu-web.net
