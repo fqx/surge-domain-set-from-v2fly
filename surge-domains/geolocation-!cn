@@ -301,6 +301,10 @@ pplx-res.cloudinary.com
 .kimi.ai
 .moonshot.ai
 
+# Qwen
+.qwen.ai
+.qwenlm.ai
+
 .agentclientprotocol.com
 .anythingllm.com
 .arena.ai
@@ -19647,33 +19651,36 @@ ntp.ubuntu.com
 # Windows
 time.windows.com
 
-# NIST: https://tf.nist.gov/tf-cgi/servers.cgi
-# regexp:^((((ut1-wwv)|(ntp\-(b|d|wwv))|(time(\-(([a-e]\-(g|b))|([a-e]\-wwv)))?))\.nist\.gov)|((ntp-c|ut1-time)|(utcnist(2|3)?))\.colorado\.edu)$
-ut1-wwv.nist.gov
-ntp-b.nist.gov
-ntp-d.nist.gov
-ntp-wwv.nist.gov
-time.nist.gov
-time-a-g.nist.gov
-time-b-g.nist.gov
-time-c-g.nist.gov
-time-d-g.nist.gov
-time-e-g.nist.gov
+# NTP Services Provided by Government Agencies / Public Institutions
+## Ústav fotoniky a elektroniky AV ČR
+ntp.ufe.cz
+time.ufe.cz
+## Hong Kong Observatory
+stdtime.gov.hk
+time.hko.hk
+## NIST: https://tf.nist.gov/tf-cgi/servers.cgi
 time-a-b.nist.gov
-time-b-b.nist.gov
-time-c-b.nist.gov
-time-d-b.nist.gov
-time-e-b.nist.gov
+time-a-g.nist.gov
 time-a-wwv.nist.gov
+time-b-b.nist.gov
+time-b-g.nist.gov
 time-b-wwv.nist.gov
+time-c-b.nist.gov
+time-c-g.nist.gov
 time-c-wwv.nist.gov
+time-d-b.nist.gov
+time-d-g.nist.gov
 time-d-wwv.nist.gov
+time-e-b.nist.gov
+time-e-g.nist.gov
 time-e-wwv.nist.gov
-ntp-c.colorado.edu
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
+time.nist.gov
+ut1-wwv.nist.gov
+## National Research Council Canada
+time.chu.nrc.ca
+time.nrc.ca
+## Macao Meteorological and Geophysical Bureau
+time.smg.gov.mo
 
 # NTP-servers: https://ntp-servers.net/servers.html
 # regexp:^ntp[0-7]\.ntp-servers\.net$
@@ -19699,9 +19706,7 @@ ntppool2.time.nl
 .ntp.nic.cz
 .ntp.ripe.net
 .ntp.se
-.ntp.ufe.cz
 .pool.ntp.org
-.time.nrc.ca
 # End of category-ntp
 # Included from category-password-management
 # Included from bitwarden
