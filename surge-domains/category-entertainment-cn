@@ -609,7 +609,16 @@ wlog.kuaishou.com
 # End of qimao
 # Included from qingtingfm
 .qingting.fm
+.qingtingfm.com
 .qtfm.cn
+
+# Ads
+.ad-cdn.qingting.fm
+.ad-cdn.qtfm.cn
+.ad.qingting.fm
+.ad.qtfm.cn
+.adlaunch.qingting.fm
+.adlaunch.qtfm.cn
 # End of qingtingfm
 # Included from sakurafrp
 # Sakura Frp 由 南京帕斯琪信息科技有限公司 运营
