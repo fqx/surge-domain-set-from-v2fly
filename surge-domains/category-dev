@@ -697,6 +697,12 @@ nix-community.github.io
 .sentry.io
 .sentry-cdn.com
 # End of sentry
+# Included from sourceforge
+.sourceforge.com
+.sourceforge.net
+.sf.net
+.fsdn.com
+# End of sourceforge
 # Included from sourcehut
 .sourcehut.org
 .sr.ht

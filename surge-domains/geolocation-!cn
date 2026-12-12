@@ -106,8 +106,11 @@ copilot-telemetry.githubusercontent.com
 
 # Google AI Studio
 ai.google.dev
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 .generativeai.google
 .makersuite.google.com
@@ -153,6 +156,8 @@ notebooklm.googleapis.com
 .aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+aicode.clients.google.com
+aicode.clients6.google.com
 .aicode.googleapis.com
 .aida.googleapis.com
 
@@ -163,7 +168,9 @@ notebooklm.googleapis.com
 # Antigravity
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 .antigravity.google
+.antigravity.google.com
 .antigravity-unleash.goog
 
 # Stitch
@@ -303,6 +310,7 @@ pplx-res.cloudinary.com
 
 # Qwen
 .qwen.ai
+.qwen.com
 .qwenlm.ai
 
 .agentclientprotocol.com
@@ -20150,12 +20158,6 @@ public-us-pingsx.api.clonoth.com
 .slideshare.net
 .slidesharecdn.com
 # End of slideshare
-# Included from sourceforge
-.sourceforge.com
-.sourceforge.net
-.sf.net
-.fsdn.com
-# End of sourceforge
 # Included from squareup
 .cash.app
 .cashbycashapp.com
@@ -21017,6 +21019,12 @@ nix-community.github.io
 .sentry.io
 .sentry-cdn.com
 # End of sentry
+# Included from sourceforge
+.sourceforge.com
+.sourceforge.net
+.sf.net
+.fsdn.com
+# End of sourceforge
 # Included from sourcehut
 .sourcehut.org
 .sr.ht
@@ -21792,8 +21800,11 @@ update.crashlytics.com
 
 # Google AI Studio
 ai.google.dev
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 .generativeai.google
 .makersuite.google.com
@@ -21839,6 +21850,8 @@ notebooklm.googleapis.com
 .aisandbox-pa.googleapis.com
 
 # Android Studio Gemini Code Assist
+aicode.clients.google.com
+aicode.clients6.google.com
 .aicode.googleapis.com
 .aida.googleapis.com
 
@@ -21849,7 +21862,9 @@ notebooklm.googleapis.com
 # Antigravity
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 .antigravity.google
+.antigravity.google.com
 .antigravity-unleash.goog
 
 # Stitch
