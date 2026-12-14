@@ -568,6 +568,9 @@ antigravity.static.usercontent.goog
 
 # Gemma
 .gemma.ai
+
+# Google Search AI Mode
+.g.ai
 # End of google-deepmind
 # Included from google-play
 .googleplay.com

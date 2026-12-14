@@ -45,6 +45,9 @@
 # GPTunnel (LLM aggregator)
 .gptunnel.ru
 
+# Kvantora (LLM aggregator)
+.kvantora.ai
+
 # Polza (LLM aggregator)
 .polza.ai
 
@@ -2170,6 +2173,7 @@ report.ap.yandex-net.ru
 # Alfa-Bank
 .alfa.me
 .alfabank.ru
+.alfabank.sale
 .alfabank.st
 .alfadirect.ru
 .myapelsin.ru
@@ -2363,6 +2367,7 @@ visor.sberbank.ru
 .t-j.ru
 .t-ofp.ru
 .t-pulse.ru
+.t-static-wv.ru
 .t-static.ru
 .t-stekovka.ru
 .t-tech.dev
@@ -2372,6 +2377,7 @@ visor.sberbank.ru
 .t-tolk.ru
 .t.finance
 .tb-esim.ru
+.tb.ru
 .tbank-online.com
 .tbank.ru
 .tconf.ru
@@ -2558,6 +2564,11 @@ sentry.iptv.rt.ru
 # End of transtelecom
 
 # Other services
+
+# edna (Russian CPaaS/messaging vendor)
+.edna.id
+.edna.io
+.edna.ru
 
 ## eXpress corporate messenger
 .corp.express
