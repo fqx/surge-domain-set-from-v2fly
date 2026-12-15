@@ -747,6 +747,7 @@ mtalk4.google.com
 .wide-youtube.l.google.com
 .withyoutube.com
 .youtu.be
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .youtube-ui.l.google.com
 .youtube.ae
@@ -916,6 +917,7 @@ mtalk4.google.com
 .youtubemobilesupport.com
 .yt.be
 .ytimg.com
+
 yt3.googleusercontent.com
 
 # Ads/tracking
@@ -1457,6 +1459,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .doubleclick.cn
 .doubleclick.com
 .doubleclick.net
+.doubleclick.ne.jp
 .fcmatch.google.com
 .google-analytics-cn.com
 .google-analytics.com
@@ -9247,9 +9250,14 @@ impala-media-production.s3.amazonaws.com
 # Included from timeweb
 .timeweb.cloud
 .timeweb.com
+.timeweb.org
 .timeweb.tech
 .timewebcloud.kz
+.tw1.ru
+.tw1.su
+.twc1.net
 .twcstorage.ru
+.webtm.ru
 # End of timeweb
 # Included from tonec
 .internetdownloadmanager.com

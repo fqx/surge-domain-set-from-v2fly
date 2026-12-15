@@ -37,6 +37,7 @@ status.alibabacloud.com
 .alibabadns.com
 .alicdn.com
 .alicloudapi.com
+.alicloudccp.com
 .alidayu.com
 .alidns.com
 .aligfwaf.com
@@ -129,7 +130,6 @@ status.alibabacloud.com
 .tce.alicdn.com
 # End of aliyun
 # Included from aliyun-drive
-.alicloudccp.com
 .alipan.com
 .aliyundrive.cloud
 .aliyundrive.com
