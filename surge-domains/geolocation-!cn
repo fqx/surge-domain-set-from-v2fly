@@ -320,10 +320,24 @@ pplx-res.cloudinary.com
 # Tabbit
 .tabbit.ai
 
+# Lovable
+.lovable.app
+.lovable.dev
+.lovableproject.com
+
+# Suno
+.suno.ai
+.suno.com
+
+# v0 (Vercel)
+.v0.app
+.v0.dev
+
 .agentclientprotocol.com
 .anythingllm.com
 .arena.ai
 .artificialanalysis.ai
+.bolt.new
 .chutes.ai
 .clawhub.ai
 .cline.bot
@@ -1817,7 +1831,7 @@ fontshop-prod-responsive-images.s3.amazonaws.com
 .udtrucksmeena.com
 # End of volvo
 
-# Bank & Finance
+# Bank & Finance & Payment
 # Included from category-finance
 # DO NOT include:category-bank-cn
 # Included from category-bank-ir
@@ -2353,50 +2367,6 @@ education.tbank.ru
 .lbkrs.com
 .wbrks.com
 # End of longbridge
-# Included from n26
-.n26.com
-.number26.de
-.tech26.de
-# End of n26
-# Included from schwab
-# 嘉信理财
-.aboutschwab.com
-.schwab.co.uk
-.schwab.com
-.schwab.com.hk
-.schwab.com.sg
-.schwabassetmanagement.com
-.schwabcdn.com
-.schwabplan.com
-.thinkorswim.com
-# End of schwab
-# Included from standardchartered
-.sc.com
-.standardchartered.com
-standchartbank.sc.omtrdc.net
-standchartbank.tt.omtrdc.net
-# End of standardchartered
-# Included from stripe
-.link.com
-.stripe-terminal-local-reader.net
-.stripe.com
-.stripe.dev
-.stripe.events
-.stripe.global
-.stripe.network
-.stripecdn.com
-# End of stripe
-# Included from wise
-.transferwise.com
-.wise.com
-# End of wise
-
-.firstrade.com
-.fxcorporate.com
-.jivara.global
-.mql5.com
-.tradingview.com
-# End of category-finance
 # Included from mastercard
 .mastercard.ae
 .mastercard.at
@@ -2601,6 +2571,11 @@ standchartbank.tt.omtrdc.net
 .bidvestbank.co.za
 .worldcurrencycard.co.za
 # End of mastercard
+# Included from n26
+.n26.com
+.number26.de
+.tech26.de
+# End of n26
 # Included from paypal
 .account-paypal.info
 .account-paypal.net
@@ -2863,6 +2838,18 @@ standchartbank.tt.omtrdc.net
 
 venmo.s3.amazonaws.com
 # End of paypal
+# Included from schwab
+# 嘉信理财
+.aboutschwab.com
+.schwab.co.uk
+.schwab.com
+.schwab.com.hk
+.schwab.com.sg
+.schwabassetmanagement.com
+.schwabcdn.com
+.schwabplan.com
+.thinkorswim.com
+# End of schwab
 # Included from softbank
 # All .softbank domains
 .softbank
@@ -2887,6 +2874,22 @@ venmo.s3.amazonaws.com
 .softbankventuresasia.com
 .softbankworld.com
 # End of softbank
+# Included from standardchartered
+.sc.com
+.standardchartered.com
+standchartbank.sc.omtrdc.net
+standchartbank.tt.omtrdc.net
+# End of standardchartered
+# Included from stripe
+.link.com
+.stripe-terminal-local-reader.net
+.stripe.com
+.stripe.dev
+.stripe.events
+.stripe.global
+.stripe.network
+.stripecdn.com
+# End of stripe
 # Included from visa
 .visa.be
 .visa.ca
@@ -3055,8 +3058,18 @@ venmo.s3.amazonaws.com
 .visasignature.co.kr
 .visb.org
 # End of visa
-## アプリペイ
+# Included from wise
+.transferwise.com
+.wise.com
+# End of wise
+
 .app-pay.jp
+.firstrade.com
+.fxcorporate.com
+.jivara.global
+.mql5.com
+.tradingview.com
+# End of category-finance
 
 # CDN companies & Services
 # Included from category-cdn-!cn
@@ -5139,6 +5152,10 @@ ebay-25-assets.s3-us-west-1.amazonaws.com
 .ggsel.com
 .ggsel.net
 # End of ggsel
+# Included from goqsystem
+.goq.co.jp
+.goqsystem.com
+# End of goqsystem
 # Included from gucci
 # All .gucci domains
 .gucci
@@ -20234,35 +20251,6 @@ public-us-pingsx.api.clonoth.com
 .twilio.jp
 .tytch.com
 # End of twilio
-# Included from vercel
-.ai-sdk.dev
-.err.sh
-.hyper.is
-.nextjs.org
-.now.sh
-.skills.sh
-.static.fun
-.title.sh
-.turborepo.org
-.vercel-dns.com
-.vercel-status.com
-.vercel.app
-.vercel.blog
-.vercel.com
-.vercel.dev
-.vercel.events
-.vercel.live
-.vercel.pub
-.vercel.sh
-.vercel.store
-.zeit-world.co.uk
-.zeit-world.com
-.zeit-world.net
-.zeit-world.org
-.zeit.co
-.zeit.sh
-.zeitworld.com
-# End of vercel
 # Included from zendesk
 .outbound.io
 .zdassets.com
@@ -21153,6 +21141,42 @@ amp.akamaized.net
 .v8.dev
 .v8project.org
 # End of v8
+# Included from vercel
+.ai-sdk.dev
+.err.sh
+.hyper.is
+.nextjs.org
+.now.sh
+.skills.sh
+.static.fun
+.title.sh
+.turborepo.dev
+.turborepo.org
+.vercel-dns.com
+.vercel-insights.com
+.vercel-status.com
+.vercel-storage.com
+.vercel.app
+.vercel.blog
+.vercel.com
+.vercel.dev
+.vercel.events
+.vercel.live
+.vercel.pub
+.vercel.sh
+.vercel.store
+.zeit-world.co.uk
+.zeit-world.com
+.zeit-world.net
+.zeit-world.org
+.zeit.co
+.zeit.sh
+.zeitworld.com
+
+# v0
+.v0.app
+.v0.com
+# End of vercel
 # Included from webflow
 .webflow-ext.com
 .webflow.com
@@ -21273,6 +21297,7 @@ amp.akamaized.net
 .rpmfusion.org
 .scientificlinux.org
 .scoop.sh
+.shadcn.com
 .shellcheck.net
 .shields.io
 .sqlite.org
