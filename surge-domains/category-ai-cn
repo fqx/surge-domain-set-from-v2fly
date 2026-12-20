@@ -46,6 +46,8 @@
 # End of doubao
 # Included from xiaomi-ai
 .miaibox.com
+.mimo.mi.com
+.mimo.xiaomi.com
 .xiaoaiassist.com
 .xiaomimimo.com
 # End of xiaomi-ai
@@ -80,8 +82,8 @@
 .happyshrimp.cn
 .sleeplesshorizon.cn
 
-# 文心一言
-.yiyan.baidu.com
+# 百度文心助手
+.wenxin.baidu.com
 
 # DuMate
 .dumate.cn
@@ -89,6 +91,9 @@
 # 秒哒
 .appmiaoda.com
 .miaoda.cn
+
+# 法行宝
+.faxingbao.com
 
 # MCP World
 .mcpworld.com
@@ -125,6 +130,8 @@
 .workbuddy.host
 # 腾讯混元
 .hunyuan.tencent.com
+# Marvis
+.marvis.qq.com
 # 元宝
 .yuanbao.tencent.com
 # 腾讯元器
@@ -145,9 +152,6 @@ ai.zhaomi.cn
 
 # 妙言AI 冀ICP备20012219号-3
 .miaoyanai.com
-
-# 法行宝 (百度)
-.faxingbao.com
 
 # 可灵AI（快手）
 .kechuangai.com
@@ -207,3 +211,11 @@ ai.zhaomi.cn
 
 # 实在智能
 .ai-indeed.com
+
+# 阶跃星辰
+.stepfun.com
+
+# 云知声
+.hivoice.cn
+.unisound.com
+.yunzhisheng.cn

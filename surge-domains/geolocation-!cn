@@ -320,6 +320,9 @@ pplx-res.cloudinary.com
 # Tabbit
 .tabbit.ai
 
+# Kling
+.kling.ai
+
 # Lovable
 .lovable.app
 .lovable.dev
@@ -29595,6 +29598,17 @@ sentry.popmechanic.ru
 
 .mindgeek.com
 # End of mindgeek
+# Included from mrbeast
+# https://en.wikipedia.org/wiki/MrBeast
+.beastgames.com
+.beastphilanthropy.org
+.feastables.com
+.lunchly.com
+.mrbeast.store
+.mrbeastburger.com
+.mrbeastjobs.com
+.themostdangerousgames.com
+# End of mrbeast
 # Included from motorola
 # source: https://crt.sh/?id=26260477772
 .hellomoto.com
