@@ -1,0 +1,77 @@
+# CAPTCHA services provided to third-party websites
+# Shared hosts which are also required by reCAPTCHA are not listed here
+
+# Included from geetest
+.geetest.com
+.geevisit.com
+.gsensebot.com
+
+geetest.datasink.sensorsdata.cn
+# End of geetest
+# Included from hcaptcha
+.botstop.com
+.hcaptcha.com
+.hcaptchastatus.com
+# End of hcaptcha
+# Included from vaptcha
+.vaptcha.com
+.vaptcha.net
+# End of vaptcha
+
+## Multi domains
+# Alibaba Cloud
+.captcha-open-southeast.aliyuncs.com
+.captcha-open.aliyuncs.com
+
+# Arkose Labs (FunCaptcha)
+.arkoselabs.com
+.funcaptcha.com
+
+# Captcha.eu
+.captcha.at
+.captcha.eu
+
+# Cloudflare Turnstile
+.challenges.cloudflare-cn.com
+.challenges.cloudflare.com
+
+# CyberSiARA
+.cybersiara.com
+.mycybersiara.com
+
+# Friendly Captcha
+.frcapi.com
+.friendlycaptcha.com
+.friendlycaptcha.eu
+
+# Google reCAPTCHA
+.recaptcha-cn.net
+.recaptcha.google.com
+.recaptcha.net
+.recaptchaenterprise.googleapis.com
+
+# HUMAN (PerimeterX)
+captcha.px-cdn.net
+captcha.px-cloud.net
+
+# NetEase Yidun
+.dun.163.com
+.dun.163yun.com
+cstaticdun.126.net
+necaptcha.nosdn.127.net
+
+# Shumei
+.fengkongcloud.cn
+.fengkongcloud.com
+
+# Tencent
+.captcha.gtimg.com
+.captcha.qcloud.com
+.captcha.qq.com
+.tycaptcha.com
+
+# TrustCaptcha
+.trustcaptcha.com
+.trustcomponent.com
+
+## Single domains

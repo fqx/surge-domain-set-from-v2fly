@@ -5372,6 +5372,8 @@ ntp5.tencent.com
 # End of flowus
 # Included from geetest
 .geetest.com
+.geevisit.com
+.gsensebot.com
 
 geetest.datasink.sensorsdata.cn
 # End of geetest
